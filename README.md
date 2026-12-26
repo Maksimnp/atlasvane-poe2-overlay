@@ -1,27 +1,21 @@
-# AtlasVane — PoE 2 Overlay
+# AtlasVane
 
-Сайт проекта: https://atlasvane.app/
+Оверлей для Path of Exile 2 (PoE 2 overlay) на Windows.
 
-Небольшой оверлей для Path of Exile 2 под Windows. Делаю его в первую очередь под себя и друзей, чтобы не сворачивать игру каждый раз ради трейд-сайта, курса сфер, карт актов или гайдов.
+Сайт: https://atlasvane.app/
 
-Работает поверх окна игры, в память клиента не лезет, ничего за игрока не нажимает. Все сборки прогоняются через VirusTotal, ссылка на отчёт есть на сайте.
+Сделал для себя, чтобы не альт-табаться постоянно на трейд, вики и гайды. Работает обычным окном поверх игры, память не читает.
 
-## Что умеет сейчас
+### Что есть
 
-- **Проверка цены (`Alt+D`)** — копирует предмет, показывает реальные лоты с торговой площадки Path of Exile 2, позволяет включать и отключать нужные моды, смотреть цену как базу для крафта и сразу понимать, подходит ли вещь под твой билд.
-- **Прохождение актов** — маршруты по всем 5 актам с картами мира при наведении, автоматическая отметка наград кампании и проверка открытой карты мира (`U`).
-- **Билды** — встроенные сборки на русском для всех 10 классов (по 3 варианта на класс под патч 1.0.1), чеклисты камней с копированием названия по клику, порядок Возвышения и импорт из Path of Building 2.
-- **Сундук, карты и торговля** — актуальные курсы валют, проверка опасных модов на Путеводных камнях и Табличках, переключение вкладок сундука через `Ctrl + колесо мыши`, возврат в убежище по `F5` и компактная панель для входящих торговых сообщений.
-- **Статистика и подсказки** — учёт времени по локациям, журнал карт эндгейма и встроенный помощник, который видит текущую зону, незакрытые задания и выбранный билд.
+- Оценка предметов по `Alt+D`: подтягивает цены с оф. трейда, можно поснимать лишние моды галочками или посмотреть цену базы
+- Маршруты по актам 1-5 с картинками карт при наведении и отметкой квестов/наград
+- Билды по всем 10 классам на русском (камни копируются кликом) + импорт из Path of Building 2
+- Курсы валют, проверка опасных модов на путеводных камнях, переключение вкладок сундука через `Ctrl + колесо`, `F5` в убежище, кнопки для входящих трейдов
+- Учёт времени по локациям и картам, плюс подсказки от ИИ по текущему экрану и билду
 
-## About (EN)
+Все сборки прогоняются через VirusTotal, ссылка на актуальный отчёт на сайте.
 
-**AtlasVane** is a Windows **PoE 2 overlay** for Path of Exile 2. Built as a personal tool to avoid constant alt-tabbing while leveling and mapping.
+---
 
-- Live price check (`Alt+D`) with selectable mods, instant buyout filters, and craft base mode
-- Act 1-5 routes with world map hover previews and automatic quest reward tracking
-- Built-in class build guides (patch 1.0.1) + Path of Building 2 import
-- Live currency rates, waystone mod warnings, stash tab scrolling (`Ctrl + Wheel`), `F5` hideout hotkey, and trade whisper bar
-- No memory reading, no gameplay automation
-
-Website and access requests: https://atlasvane.app/
+Windows overlay for Path of Exile 2 (PoE 2 overlay): price checking (`Alt+D`), act 1-5 route maps, class guides, currency rates, waystone checks, stash scrolling (`Ctrl + wheel`), and trade whisper buttons. Website: https://atlasvane.app/
